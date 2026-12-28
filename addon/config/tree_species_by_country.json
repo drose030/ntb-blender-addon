@@ -1,0 +1,3128 @@
+{
+ "_comment": "Shares of tree genera per country and climate zone, for places where OpenStreetMap names none. The shares are fractions of what `basis` states; `other` is the rest. `genera` maps each genus to the tree model that stands for it; `model_wanted` marks one that deserves a model of its own. `alias_of` borrows another zone's block. Only figures were taken from the sources, no text. For the order in which the entries apply see shares_for in project_format/tree_species.py.",
+ "version": 2,
+ "models": [
+  "acacia",
+  "ash",
+  "aspen",
+  "beech",
+  "casuarina",
+  "chestnut",
+  "cryptomeria",
+  "cupressus",
+  "eucalyptus",
+  "ficus",
+  "lime",
+  "live_oak",
+  "oak",
+  "palm_date",
+  "palm_fan",
+  "palm_royal",
+  "pine",
+  "plane",
+  "spruce",
+  "tropical"
+ ],
+ "sources": {
+  "bwi-2022": {
+   "title": "Der Wald in Deutschland: ausgewaehlte Ergebnisse der vierten Bundeswaldinventur",
+   "publisher": "BMLEH / Thuenen-Institut",
+   "year": 2024,
+   "url": "https://www.bundeswaldinventur.de/fileadmin/Projekte/2025/Bundeswaldinventur/BWI-2022_Broschuere_bf-neu.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "berlin-street-trees-2025": {
+   "title": "Strassenbaeume in Berlin, Bestand nach Gattungen (Bericht Nr. 75)",
+   "publisher": "Senatsverwaltung fuer Mobilitaet, Verkehr, Klimaschutz und Umwelt Berlin",
+   "year": 2025,
+   "url": "https://www.berlin.de/sen/uvk/_assets/natur-gruen/stadtgruen/daten-und-fakten/ausw_75.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "oewi-waldbericht-2023": {
+   "title": "Oesterreichischer Waldbericht 2023 (Oesterreichische Waldinventur 2016/21)",
+   "publisher": "BMLUK",
+   "year": 2023,
+   "url": "https://www.bmluk.gv.at/dam/jcr:a5c90b98-5c24-4bd6-a9f1-60cbbda8cfff/BML_broschuere_oesterreichischer_waldbericht2023_200dpi_pac3.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "wien-street-trees-2023": {
+   "title": "Strassenbaeume nach Baumgattungen und Altersgruppen 2023 (OGD table)",
+   "publisher": "Stadt Wien / Wiener Stadtgaerten",
+   "year": 2023,
+   "url": "https://www.wien.gv.at/downloads/tab-1.1.7-stadtgebiet.csv",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "lfi5-waldwissen-2025": {
+   "title": "Waldbericht Schweiz 2025 (LFI5 interim results 2018-2022), summary",
+   "publisher": "waldwissen.net (WSL / BAFU report)",
+   "year": 2025,
+   "url": "https://www.waldwissen.net/de/technik-und-planung/waldinventur/waldbericht-schweiz-2025",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "zurich-biodiv-index-2021": {
+   "title": "Biodiversitaetsindex 2021 fuer Stadtbaeume im Klimawandel, Table A1",
+   "publisher": "SWILD / Gruen Stadt Zuerich",
+   "year": 2021,
+   "url": "https://kommbio.de/wp-content/uploads/2022/10/be_stadtbaumbiodivindex_swild_gsz_20211209def.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "nbi7-wur": {
+   "title": "Zevende Nederlandse Bosinventarisatie (WOt-rapport 142), Table 6.1",
+   "publisher": "Wageningen Environmental Research",
+   "year": 2022,
+   "url": "https://edepot.wur.nl/571720",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "natuur-milieu-bomen-2023": {
+   "title": "Bomen voor biodiversiteit, annex 3 (28 municipalities)",
+   "publisher": "Natuur & Milieu",
+   "year": 2023,
+   "url": "https://natuurenmilieu.nl/app/uploads/Bomenonderzoek-Nederlandse-gemeenten-Natuur-Milieu.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "ign-memento-2024": {
+   "title": "Memento 2024 (inventaire forestier national), principaux chiffres sur les essences",
+   "publisher": "IGN",
+   "year": 2024,
+   "url": "https://www.ign.fr/publications-de-l-ign/institut/kiosque/publications/docs_thematiques/memento-2024.pdf",
+   "licence": "non-commercial reproduction only; facts only, not reproduced"
+  },
+  "paris-les-arbres": {
+   "title": "Les arbres (Paris open data), domanialite Alignement",
+   "publisher": "Ville de Paris",
+   "year": 2026,
+   "url": "https://opendata.paris.fr/explore/dataset/les-arbres/",
+   "licence": "ODbL 1.0"
+  },
+  "wallonia-forest-2021": {
+   "title": "L'environnement wallon en 10 infographies: Forets",
+   "publisher": "SPW Wallonie",
+   "year": 2021,
+   "url": "https://etat.environnement.wallonie.be/files/Infographie_2021/PDF/10.For%C3%AAts.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "brussels-trees": {
+   "title": "Arbres geres par la Ville de Bruxelles, Bruxelles Environnement et Bruxelles Mobilite",
+   "publisher": "opendata.brussels.be",
+   "year": 2026,
+   "url": "https://opendata.brussels.be/api/explore/v2.1/catalog/datasets/arbres-bomen-vbx-be-bm/records",
+   "licence": "CC BY 4.0"
+  },
+  "lux-ifl3-2023": {
+   "title": "Chiffres cles de la foret luxembourgeoise, IFN 3e cycle (situation 2023)",
+   "publisher": "Administration de la nature et des forets, Luxembourg",
+   "year": 2025,
+   "url": "https://environnement.public.lu/dam-assets/documents/publications/2025/dpliant-ifl3.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "lux-city-trees-2024": {
+   "title": "Les arbres dans la ville (brochure; cadastre of January 2023)",
+   "publisher": "Ville de Luxembourg",
+   "year": 2024,
+   "url": "https://www.vdl.lu/sites/default/files/media/document/VDL_brochure_arbres_en_ville_PROD_FR_BD_0.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "infc-2015-springer": {
+   "title": "Italian National Forest Inventory, Methods and Results of the Third Survey, chapter 7, Table 7.7 (INFC2015)",
+   "publisher": "Springer (Gasparini et al.)",
+   "year": 2022,
+   "url": "https://link.springer.com/content/pdf/10.1007/978-3-030-98678-0_7.pdf",
+   "licence": "CC BY 4.0"
+  },
+  "bologna-trees": {
+   "title": "Alberi in manutenzione (trees in paved pits, field dimora Formella)",
+   "publisher": "Comune di Bologna",
+   "year": 2026,
+   "url": "https://opendata.comune.bologna.it/api/explore/v2.1/catalog/datasets/alberi-manutenzioni/records",
+   "licence": "CC BY 4.0"
+  },
+  "forestresearch-fs2025": {
+   "title": "Forestry Statistics 2025, chapter 1, tables 1.8c and 1.9c",
+   "publisher": "Forest Research (GB)",
+   "year": 2025,
+   "url": "https://cdn.forestresearch.gov.uk/2025/09/FS2025_Ch1-68d4f71b97f6f.pdf",
+   "licence": "Crown copyright; facts only, not reproduced"
+  },
+  "islington-itree-2019": {
+   "title": "Islington Public Tree Inventory, i-Tree Eco Inventory Report",
+   "publisher": "Treeconomics",
+   "year": 2019,
+   "url": "https://www.treeconomics.co.uk/wp-content/uploads/2020/07/Islington-Inventory-Report-v5KR-.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "ie-nfi-2017": {
+   "title": "Ireland's National Forest Inventory 2017 - Results, table 4.2.1",
+   "publisher": "DAFM (copy at the European Forest Data Centre)",
+   "year": 2018,
+   "url": "https://forest.eea.europa.eu/resolveuid/eb29abf8-7e56-4a56-a1b6-416e8122272e/@@download/file",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "dublin-trees": {
+   "title": "Tree DCC (total tree population CSV)",
+   "publisher": "Dublin City Council",
+   "year": 2024,
+   "url": "https://data.smartdublin.ie/dataset/tree-dcc",
+   "licence": "CC BY"
+  },
+  "miteco-aef-2017": {
+   "title": "Anuario de Estadistica Forestal 2017, Estructura forestal, tables 2.6 and 2.7",
+   "publisher": "MITECO",
+   "year": 2017,
+   "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/estadisticas/aef2017_estructuraforestal_tcm30-521696.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "madrid-arbolado-2018": {
+   "title": "Analisis del arbolado viario, Ciudad de Madrid",
+   "publisher": "Ayuntamiento de Madrid",
+   "year": 2018,
+   "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/ZonasVerdes/TodoSobre/PlanInfraestructuraVerdeYBiodiversidad/ResultadosCiudadMadrid/Ficha%20Madrid%20arbolado%20viario.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "icnf-ifn6-2015": {
+   "title": "6.o Inventario Florestal Nacional, Relatorio Final (IFN6), table 106.PTC",
+   "publisher": "ICNF",
+   "year": 2019,
+   "url": "https://www.icnf.pt/api/file/doc/c8cc40b3b7ec8541",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "lisboa-arvoredo": {
+   "title": "Arvoredo (LOCAL = Via publica)",
+   "publisher": "Camara Municipal de Lisboa",
+   "year": 2026,
+   "url": "https://dados.gov.pt/en/datasets/arvoredo",
+   "licence": "CC0 1.0"
+  },
+  "fia-wo97-2017": {
+   "title": "Forest Resources of the United States, 2017 (WO-GTR-97), tables 21 and 22",
+   "publisher": "USDA Forest Service",
+   "year": 2019,
+   "url": "https://research.fs.usda.gov/treesearch/57903",
+   "licence": "US federal work, public domain"
+  },
+  "nyc-street-trees-2015": {
+   "title": "2015 Street Tree Census - Tree Data",
+   "publisher": "NYC Parks / NYC Open Data",
+   "year": 2016,
+   "url": "https://catalog.data.gov/dataset/2015-street-tree-census-tree-data",
+   "licence": "public access (no licence named)"
+  },
+  "soef-2020": {
+   "title": "State of Europe's Forests 2020, figure 1.2-2",
+   "publisher": "FOREST EUROPE",
+   "year": 2020,
+   "url": "https://foresteurope.org/wp-content/uploads/2016/08/SoEF_2020.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "streettree-arxiv-2026": {
+   "title": "StreetTree: a large-scale global benchmark for fine-grained tree species classification",
+   "publisher": "Li et al., arXiv:2602.19123",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2602.19123",
+   "licence": "CC BY 4.0"
+  },
+  "fra2020-swe": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): Sweden",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/cb0063en/cb0063en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-fin": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): Finland",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/ca9995en/ca9995en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-nor": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): Norway",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/cb0042en/cb0042en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-rus": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): Russian Federation",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/cb0053en/cb0053en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-can": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): Canada",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/ca9983en/ca9983en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-chn": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): China",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/ca9980en/ca9980en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-jpn": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): Japan",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/cb0016en/cb0016en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-kor": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): Republic of Korea",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/cb0055en/cb0055en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-idn": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): Indonesia",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/cb0007en/cb0007en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-ind": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): India",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/cb0008en/cb0008en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-tur": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): Turkey",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/cb0081en/cb0081en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-chl": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): Chile",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/cb0098es/cb0098es.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-col": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): Colombia",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/cb0099es/cb0099es.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "fra2020-zaf": {
+   "title": "FAO, Global Forest Resources Assessment 2020, country report, table 2b (growing stock composition): South Africa",
+   "publisher": "FAO / national correspondent",
+   "year": 2020,
+   "url": "https://www.fao.org/3/cb0074en/cb0074en.pdf",
+   "licence": "facts only, not reproduced (country-submitted report, no licence stated)"
+  },
+  "abares-sofr-2018": {
+   "title": "Australia's forests at a glance 2019, with data to 2017-18: Australia's forest area by forest type (eucalypt 101,058, acacia 10,813, melaleuca 6,382 of 131,615 thousand ha native forest)",
+   "publisher": "ABARES (Commonwealth of Australia)",
+   "year": 2019,
+   "url": "https://www.agriculture.gov.au/sites/default/files/documents/Forests_at_glance_2019.pdf",
+   "licence": "CC BY 4.0 (the imprint page of the PDF; DOI 10.25814/5dc8d577976b8)"
+  },
+  "helsinki-trees-2026": {
+   "title": "Helsingin kaupungin puurekisteri (Helsinki tree register, WFS Puurekisteri_piste, paatyyppi Katu)",
+   "publisher": "City of Helsinki / HRI",
+   "year": 2026,
+   "url": "https://hri.fi/data/en/dataset/helsingin-kaupungin-puurekisteri",
+   "licence": "CC BY 4.0"
+  },
+  "edmonton-trees-2026": {
+   "title": "Trees (City of Edmonton open data, location_type Boulevard)",
+   "publisher": "City of Edmonton",
+   "year": 2026,
+   "url": "https://data.edmonton.ca/resource/eecg-fc54.json",
+   "licence": "City of Edmonton Open Data Terms of Use v2.1 (worldwide, royalty-free, commercial use allowed)"
+  },
+  "vancouver-trees-2026": {
+   "title": "Public trees (City of Vancouver open data)",
+   "publisher": "City of Vancouver",
+   "year": 2026,
+   "url": "https://opendata.vancouver.ca/explore/dataset/public-trees/",
+   "licence": "Open Government Licence - Vancouver"
+  },
+  "sf-street-trees-2026": {
+   "title": "San Francisco Street Tree Inventory (legalstatus DPW Maintained)",
+   "publisher": "San Francisco Public Works / DataSF",
+   "year": 2026,
+   "url": "https://data.sf.gov/resource/tkzw-k3nq.json",
+   "licence": "ODC Public Domain Dedication and Licence (PDDL 1.0)"
+  },
+  "denver-trees-2026": {
+   "title": "Tree Inventory Denver (site designations Street Tree and Private Maintained Street Tree)",
+   "publisher": "City and County of Denver",
+   "year": 2026,
+   "url": "https://data.colorado.gov/resource/wz8h-dap6.json",
+   "licence": "Public Domain (as stated by the portal)"
+  },
+  "buenosaires-arbolado-2018": {
+   "title": "Arbolado Publico Lineal 2017-2018 (CSV, 370,180 street trees)",
+   "publisher": "Gobierno de la Ciudad de Buenos Aires",
+   "year": 2018,
+   "url": "https://data.buenosaires.gob.ar/dataset/arbolado-publico-lineal",
+   "licence": "CC BY 2.5 AR"
+  },
+  "nairobi-trees-2023": {
+   "title": "Nairobi street trees, field data of 12 neighbourhoods (Gerow et al.)",
+   "publisher": "Zenodo 13893349",
+   "year": 2024,
+   "url": "https://zenodo.org/records/13893349",
+   "licence": "CC BY 4.0"
+  },
+  "lagos-trees-2024": {
+   "title": "Data from: The abundance and distributional (in)equalities of forageable street tree resources in Lagos Metropolis (Adeyemi and Shackleton)",
+   "publisher": "Zenodo 12565357 / Dryad",
+   "year": 2024,
+   "url": "https://zenodo.org/records/12565357",
+   "licence": "CC0 1.0"
+  },
+  "nilim-japan-2022": {
+   "title": "Waga kuni no gairoju XII (road greening tree survey, 31 March 2022), national totals of street trees (high trees)",
+   "publisher": "NILIM, MLIT (Japan)",
+   "year": 2022,
+   "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1246pdf/ks1246_04.pdf",
+   "licence": "facts only, not reproduced (no licence stated)"
+  },
+  "melbourne-trees-2025": {
+   "title": "Trees, with species and dimensions (Urban Forest), located_in Street",
+   "publisher": "City of Melbourne",
+   "year": 2025,
+   "url": "https://data.melbourne.vic.gov.au/explore/dataset/trees-with-species-and-dimensions-urban-forest/",
+   "licence": "CC BY 4.0"
+  },
+  "fia-fl-2023": {
+   "title": "FIA EVALIDator, Florida evaluation group 122023: aboveground biomass of live trees (>=1 in d.b.h./d.r.c.) on forest land by species, summed to genus (3,062 plots)",
+   "publisher": "USDA Forest Service, Forest Inventory and Analysis Program",
+   "year": 2023,
+   "url": "https://apps.fs.usda.gov/fiadb-api/evalidator",
+   "licence": "US federal government work (no copyright, 17 USC 105); the FIA pages state no separate licence text - facts only"
+  },
+  "miami-beach-trees": {
+   "title": "Miami Beach Tree Inventory (gc_TreeInventory MapServer layer 0, 56,448 records, GPS dates 2013-2022)",
+   "publisher": "City of Miami Beach Public Works GIS",
+   "year": 2022,
+   "url": "https://gis.miamibeachfl.gov/public/rest/services/gc/gc_TreeInventory/MapServer/0",
+   "licence": "no licence stated (ArcGIS item 639732e2bf4043c7898dd7fbf495d08f has empty licenseInfo, public access) - facts only"
+  },
+  "nola-tree-location": {
+   "title": "Tree Location (3tyj-9x33, 106,820 points, updated 2025-04-17)",
+   "publisher": "City of New Orleans open data (Parks and Parkways / GIS)",
+   "year": 2025,
+   "url": "https://data.nola.gov/api/views/3tyj-9x33.json",
+   "licence": "no licence stated (Socrata licence field empty) - facts only"
+  },
+  "austin-tree-inventory": {
+   "title": "Tree Inventory (wrik-xasw, 62,274 points, as of 2020-03-13)",
+   "publisher": "City of Austin open data portal",
+   "year": 2020,
+   "url": "https://datahub.austintexas.gov/api/views/wrik-xasw.json",
+   "licence": "Public Domain (Socrata licenseId PUBLIC_DOMAIN)"
+  },
+  "barcelona-arbrat-viari": {
+   "title": "Arbrat viari (street trees ARBRE VIARI + PALMERA VIARI, CSV)",
+   "publisher": "Ajuntament de Barcelona, Open Data BCN",
+   "year": 2026,
+   "url": "https://opendata-ajuntament.barcelona.cat/data/api/action/package_show?id=arbrat-viari",
+   "licence": "CC BY 4.0 (CKAN license_title: Creative Commons Attribution 4.0)"
+  },
+  "valencia-arbolado": {
+   "title": "Arbratge / Arbolado (ArcGIS layer MedioAmbiente/151, 161,761 trees, tipo_situacion per tree)",
+   "publisher": "Ajuntament de Valencia (Open Data VLCi)",
+   "year": 2026,
+   "url": "https://opendata.vlci.valencia.es/dataset/arbratge-arbolado",
+   "licence": "CC BY 4.0 (CKAN: Atribucion 4.0 Internacional)"
+  },
+  "miteco-ifn3-canarias": {
+   "title": "Tercer Inventario Forestal Nacional 1997-2007, Canarias (chapter text, Tables 2 and 3: area by species of monte arbolado, IFN2 and IFN3)",
+   "publisher": "MITECO (Banco de Datos de la Naturaleza)",
+   "year": 2007,
+   "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/servicios/banco-datos-naturaleza/canarias_tcm30-290819.pdf",
+   "licence": "no licence stated (facts only, not reproduced)"
+  }
+ },
+ "genera": {
+  "Abies": {
+   "english": "fir",
+   "model": "spruce",
+   "model_wanted": false
+  },
+  "Acacia": {
+   "english": "wattle",
+   "model": "acacia",
+   "model_wanted": false
+  },
+  "Acer": {
+   "english": "maple",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Aesculus": {
+   "english": "horse chestnut",
+   "model": "chestnut",
+   "model_wanted": false
+  },
+  "Aextoxicum": {
+   "english": "olivillo",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Albizia": {
+   "english": "silk tree",
+   "model": "acacia",
+   "model_wanted": false
+  },
+  "Allocasuarina": {
+   "english": "she-oak",
+   "model": "casuarina",
+   "model_wanted": false
+  },
+  "Alnus": {
+   "english": "alder",
+   "model": "aspen",
+   "model_wanted": false
+  },
+  "Anacardium": {
+   "english": "cashew and espave",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Angophora": {
+   "english": "apple gum",
+   "model": "eucalyptus",
+   "model_wanted": false
+  },
+  "Anogeissus": {
+   "english": "dhaura",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Araucaria": {
+   "english": "monkey puzzle and araucaria",
+   "model": "pine",
+   "model_wanted": false
+  },
+  "Arbutus": {
+   "english": "strawberry tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Archontophoenix": {
+   "english": "king palm",
+   "model": "palm_royal",
+   "model_wanted": false
+  },
+  "Azadirachta": {
+   "english": "neem",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Banksia": {
+   "english": "banksia",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Beilschmiedia": {
+   "english": "medang",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Betula": {
+   "english": "birch",
+   "model": "aspen",
+   "model_wanted": false
+  },
+  "Bismarckia": {
+   "english": "Bismarck palm",
+   "model": "palm_fan",
+   "model_wanted": false
+  },
+  "Boswellia": {
+   "english": "salai",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Brachychiton": {
+   "english": "bottle tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Bucida": {
+   "english": "black olive",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Bulnesia": {
+   "english": "lignum vitae",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Bursera": {
+   "english": "gumbo limbo",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Caesalpinia": {
+   "english": "poinciana relatives",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Callistemon": {
+   "english": "bottlebrush",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Calophyllum": {
+   "english": "beautyleaf",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Carpinus": {
+   "english": "hornbeam",
+   "model": "beech",
+   "model_wanted": false
+  },
+  "Carya": {
+   "english": "hickory",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Castanea": {
+   "english": "sweet chestnut",
+   "model": "chestnut",
+   "model_wanted": false
+  },
+  "Casuarina": {
+   "english": "she-oak",
+   "model": "casuarina",
+   "model_wanted": false
+  },
+  "Catalpa": {
+   "english": "catalpa",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Cedrus": {
+   "english": "cedar",
+   "model": "pine",
+   "model_wanted": false
+  },
+  "Celtis": {
+   "english": "hackberry",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Cercis": {
+   "english": "Judas tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Chamaecyparis": {
+   "english": "Hinoki cypress and false cypress",
+   "model": "cryptomeria",
+   "model_wanted": false
+  },
+  "Chamaerops": {
+   "english": "dwarf fan palm",
+   "model": "palm_fan",
+   "model_wanted": false
+  },
+  "Citrus": {
+   "english": "citrus",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Clusia": {
+   "english": "copey",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Coccoloba": {
+   "english": "sea grape",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Coccothrinax": {
+   "english": "silver thatch palm",
+   "model": "palm_fan",
+   "model_wanted": false
+  },
+  "Cocos": {
+   "english": "coconut palm",
+   "model": "palm_royal",
+   "model_wanted": false
+  },
+  "Conocarpus": {
+   "english": "buttonwood",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Cordia": {
+   "english": "geiger tree",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Cornus": {
+   "english": "dogwood",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Corylus": {
+   "english": "hazel",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Corymbia": {
+   "english": "bloodwood and spotted gum",
+   "model": "eucalyptus",
+   "model_wanted": false
+  },
+  "Crataegus": {
+   "english": "hawthorn",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Croton": {
+   "english": "croton",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Cryptomeria": {
+   "english": "Japanese cedar (sugi)",
+   "model": "cryptomeria",
+   "model_wanted": false
+  },
+  "Cunninghamia": {
+   "english": "Chinese fir",
+   "model": "pine",
+   "model_wanted": false
+  },
+  "Cupressus": {
+   "english": "cypress",
+   "model": "cupressus",
+   "model_wanted": false
+  },
+  "Dasyphyllum": {
+   "english": "trevo",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Delonix": {
+   "english": "flamboyant",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Dipterocarpus": {
+   "english": "keruing",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Dracaena": {
+   "english": "dragon tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Dypsis": {
+   "english": "areca palm",
+   "model": "palm_royal",
+   "model_wanted": false
+  },
+  "Dysoxylum": {
+   "english": "jambu",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Ehretia": {
+   "english": "ehretia",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Eperua": {
+   "english": "wallaba",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Erica": {
+   "english": "tree heath",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Eriobotrya": {
+   "english": "loquat",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Erisma": {
+   "english": "erisma",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Eucalyptus": {
+   "english": "eucalyptus",
+   "model": "eucalyptus",
+   "model_wanted": false
+  },
+  "Eucryphia": {
+   "english": "ulmo",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Eugenia": {
+   "english": "stopper",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Fagus": {
+   "english": "beech",
+   "model": "beech",
+   "model_wanted": false
+  },
+  "Ficus": {
+   "english": "fig",
+   "model": "ficus",
+   "model_wanted": false
+  },
+  "Filicium": {
+   "english": "fern tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Fraxinus": {
+   "english": "ash",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Ginkgo": {
+   "english": "ginkgo",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Gleditsia": {
+   "english": "honey locust",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Gordonia": {
+   "english": "loblolly bay",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Goupia": {
+   "english": "goupia",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Grevillea": {
+   "english": "silky oak",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Gymnocladus": {
+   "english": "Kentucky coffee tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Humiria": {
+   "english": "humiria",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Hyophorbe": {
+   "english": "bottle palm",
+   "model": "palm_royal",
+   "model_wanted": false
+  },
+  "Ilex": {
+   "english": "holly",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Jacaranda": {
+   "english": "jacaranda",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Juniperus": {
+   "english": "juniper",
+   "model": "pine",
+   "model_wanted": false
+  },
+  "Koelreuteria": {
+   "english": "golden rain tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Lagerstroemia": {
+   "english": "crape myrtle",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Lagunaria": {
+   "english": "Norfolk Island hibiscus",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Lannea": {
+   "english": "jhingan",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Larix": {
+   "english": "larch",
+   "model": "pine",
+   "model_wanted": false
+  },
+  "Latania": {
+   "english": "latan palm",
+   "model": "palm_fan",
+   "model_wanted": false
+  },
+  "Laureliopsis": {
+   "english": "tepa",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Laurus": {
+   "english": "laurel",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Ligustrum": {
+   "english": "privet",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Liquidambar": {
+   "english": "sweetgum",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Liriodendron": {
+   "english": "tulip tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Livistona": {
+   "english": "fan palm (Livistona)",
+   "model": "palm_fan",
+   "model_wanted": false
+  },
+  "Lophostemon": {
+   "english": "brush box",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Lysiloma": {
+   "english": "wild tamarind",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Magnolia": {
+   "english": "magnolia",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Malus": {
+   "english": "apple and crab apple",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Mangifera": {
+   "english": "mango",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Markhamia": {
+   "english": "markhamia",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Maytenus": {
+   "english": "mayten",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Melaleuca": {
+   "english": "paperbark",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Melia": {
+   "english": "chinaberry",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Metrosideros": {
+   "english": "New Zealand Christmas tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Micrandra": {
+   "english": "micrandra",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Monopteryx": {
+   "english": "monopteryx",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Morella": {
+   "english": "fire tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Morus": {
+   "english": "mulberry",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Mouriri": {
+   "english": "mouriri",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Myrcianthes": {
+   "english": "stopper",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Nothofagus": {
+   "english": "southern beech",
+   "model": "beech",
+   "model_wanted": false
+  },
+  "Nyssa": {
+   "english": "tupelo",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Olea": {
+   "english": "olive",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Parrotia": {
+   "english": "Persian ironwood",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Payena": {
+   "english": "nyatoh",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Persea": {
+   "english": "avocado",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Phoenix": {
+   "english": "date palm",
+   "model": "palm_date",
+   "model_wanted": false
+  },
+  "Phytolacca": {
+   "english": "ombu",
+   "model": "ficus",
+   "model_wanted": false
+  },
+  "Picea": {
+   "english": "spruce",
+   "model": "spruce",
+   "model_wanted": false
+  },
+  "Pinus": {
+   "english": "pine",
+   "model": "pine",
+   "model_wanted": false
+  },
+  "Pittosporum": {
+   "english": "pittosporum",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Platanus": {
+   "english": "plane",
+   "model": "plane",
+   "model_wanted": false
+  },
+  "Polyalthia": {
+   "english": "mast tree",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Populus": {
+   "english": "poplar",
+   "model": "aspen",
+   "model_wanted": false
+  },
+  "Prunus": {
+   "english": "cherry and plum",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Pseudotsuga": {
+   "english": "Douglas fir",
+   "model": "pine",
+   "model_wanted": false
+  },
+  "Ptychosperma": {
+   "english": "Alexander palm",
+   "model": "palm_royal",
+   "model_wanted": false
+  },
+  "Pyrus": {
+   "english": "pear",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Quercus": {
+   "english": "oak",
+   "model": "oak",
+   "model_wanted": false
+  },
+  "Quercus virginiana": {
+   "english": "live oak",
+   "model": "live_oak",
+   "model_wanted": false
+  },
+  "Rhizophora": {
+   "english": "red mangrove",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Robinia": {
+   "english": "black locust",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Roystonea": {
+   "english": "royal palm",
+   "model": "palm_royal",
+   "model_wanted": false
+  },
+  "Sabal": {
+   "english": "cabbage palm",
+   "model": "palm_fan",
+   "model_wanted": false
+  },
+  "Salix": {
+   "english": "willow",
+   "model": "aspen",
+   "model_wanted": false
+  },
+  "Saxegothaea": {
+   "english": "Prince Albert's yew",
+   "model": "pine",
+   "model_wanted": false
+  },
+  "Schinus": {
+   "english": "pepper tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Shorea": {
+   "english": "meranti and sal",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Simaba": {
+   "english": "simaba",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Sophora": {
+   "english": "Japanese pagoda tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Sorbus": {
+   "english": "rowan and whitebeam",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Spathodea": {
+   "english": "African tulip tree",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Styphnolobium": {
+   "english": "Japanese pagoda tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Swietenia": {
+   "english": "mahogany",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Syagrus": {
+   "english": "queen palm",
+   "model": "palm_royal",
+   "model_wanted": false
+  },
+  "Syringa": {
+   "english": "lilac",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Syzygium": {
+   "english": "satin ash and lilly pilly",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Tabebuia": {
+   "english": "trumpet tree",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Tachigali": {
+   "english": "tachigali",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Tamarix": {
+   "english": "tamarisk",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Taxodium": {
+   "english": "bald cypress",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Tectona": {
+   "english": "teak",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Terminalia": {
+   "english": "terminalia",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Thrinax": {
+   "english": "thatch palm",
+   "model": "palm_fan",
+   "model_wanted": false
+  },
+  "Thuja": {
+   "english": "thuja and arborvitae",
+   "model": "pine",
+   "model_wanted": false
+  },
+  "Tilia": {
+   "english": "lime",
+   "model": "lime",
+   "model_wanted": false
+  },
+  "Tipuana": {
+   "english": "tipu tree",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Trachycarpus": {
+   "english": "windmill palm",
+   "model": "palm_fan",
+   "model_wanted": false
+  },
+  "Tristaniopsis": {
+   "english": "water gum",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Tsuga": {
+   "english": "hemlock",
+   "model": "spruce",
+   "model_wanted": false
+  },
+  "Ulmus": {
+   "english": "elm",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Vatica": {
+   "english": "resak",
+   "model": "tropical",
+   "model_wanted": false
+  },
+  "Veitchia": {
+   "english": "Christmas palm",
+   "model": "palm_royal",
+   "model_wanted": false
+  },
+  "Washingtonia": {
+   "english": "fan palm",
+   "model": "palm_fan",
+   "model_wanted": false
+  },
+  "Weinmannia": {
+   "english": "tineo",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Wodyetia": {
+   "english": "foxtail palm",
+   "model": "palm_royal",
+   "model_wanted": false
+  },
+  "Yucca": {
+   "english": "yucca",
+   "model": "ash",
+   "model_wanted": false
+  },
+  "Zelkova": {
+   "english": "zelkova",
+   "model": "ash",
+   "model_wanted": false
+  }
+ },
+ "countries": {
+  "de": {
+   "woodland": {
+    "source": "bwi-2022",
+    "basis": "area of productive forest, 2022",
+    "shares": {
+     "Pinus": 0.218,
+     "Picea": 0.209,
+     "Fagus": 0.166,
+     "Quercus": 0.115,
+     "Betula": 0.047,
+     "Acer": 0.03,
+     "Larix": 0.029,
+     "Alnus": 0.026,
+     "Pseudotsuga": 0.024,
+     "Abies": 0.019,
+     "Fraxinus": 0.018
+    },
+    "other": 0.099
+   },
+   "street": {
+    "source": "berlin-street-trees-2025",
+    "basis": "street-tree stems, Berlin, 439,348 trees, 31.12.2025",
+    "shares": {
+     "Tilia": 0.34,
+     "Acer": 0.21,
+     "Quercus": 0.09,
+     "Platanus": 0.06,
+     "Aesculus": 0.05,
+     "Pinus": 0.03,
+     "Robinia": 0.03,
+     "Betula": 0.02,
+     "Crataegus": 0.02,
+     "Ulmus": 0.02,
+     "Carpinus": 0.02,
+     "Prunus": 0.02,
+     "Populus": 0.02,
+     "Fraxinus": 0.01
+    },
+    "other": 0.06
+   }
+  },
+  "at": {
+   "woodland": {
+    "source": "oewi-waldbericht-2023",
+    "basis": "share of the forest (basis not stated), 2016/21",
+    "shares": {
+     "Picea": 0.462,
+     "Fagus": 0.105,
+     "Larix": 0.048,
+     "Pinus": 0.037,
+     "Abies": 0.024,
+     "Quercus": 0.018
+    },
+    "other": 0.306
+   },
+   "street": {
+    "source": "wien-street-trees-2023",
+    "basis": "street-tree stems, Vienna, 99,382 trees, 2023",
+    "shares": {
+     "Acer": 0.257,
+     "Tilia": 0.156,
+     "Aesculus": 0.096,
+     "Fraxinus": 0.09,
+     "Celtis": 0.045,
+     "Platanus": 0.043,
+     "Pyrus": 0.036,
+     "Carpinus": 0.031,
+     "Prunus": 0.028,
+     "Gleditsia": 0.026,
+     "Robinia": 0.024,
+     "Ulmus": 0.021
+    },
+    "other": 0.147
+   }
+  },
+  "ch": {
+   "woodland": {
+    "source": "lfi5-waldwissen-2025",
+    "basis": "growing stock, LFI5 interim 2018-2022",
+    "shares": {
+     "Picea": 0.42,
+     "Fagus": 0.18,
+     "Abies": 0.16,
+     "Larix": 0.06,
+     "Acer": 0.04,
+     "Pinus": 0.03,
+     "Quercus": 0.02
+    },
+    "other": 0.09
+   },
+   "street": {
+    "source": "zurich-biodiv-index-2021",
+    "basis": "street-tree stems, Zurich, 22,166 trees, 2019; top 30 species only, so a lower bound per genus",
+    "shares": {
+     "Acer": 0.19,
+     "Platanus": 0.083,
+     "Aesculus": 0.074,
+     "Prunus": 0.073,
+     "Tilia": 0.072,
+     "Robinia": 0.053,
+     "Betula": 0.044,
+     "Populus": 0.034,
+     "Fraxinus": 0.029
+    },
+    "other": 0.348
+   }
+  },
+  "nl": {
+   "woodland": {
+    "source": "nbi7-wur",
+    "basis": "area by main species, NBI-7 2017-2021 (10 % not visited or felled sits in other)",
+    "shares": {
+     "Pinus": 0.316,
+     "Quercus": 0.205,
+     "Betula": 0.063,
+     "Pseudotsuga": 0.046,
+     "Larix": 0.045,
+     "Fagus": 0.04,
+     "Picea": 0.027,
+     "Fraxinus": 0.027,
+     "Alnus": 0.026,
+     "Populus": 0.024,
+     "Salix": 0.018,
+     "Acer": 0.01
+    },
+    "other": 0.153
+   },
+   "street": {
+    "source": "natuur-milieu-bomen-2023",
+    "basis": "all public trees of 28 municipalities, 2.49 million, top-25 species only, data to 2022",
+    "shares": {
+     "Quercus": 0.12,
+     "Fraxinus": 0.07,
+     "Tilia": 0.07,
+     "Acer": 0.07,
+     "Salix": 0.04,
+     "Platanus": 0.04,
+     "Alnus": 0.03,
+     "Fagus": 0.03,
+     "Populus": 0.03,
+     "Ulmus": 0.04,
+     "Betula": 0.02,
+     "Carpinus": 0.02,
+     "Robinia": 0.02
+    },
+    "other": 0.4
+   }
+  },
+  "fr": {
+   "woodland": {
+    "source": "ign-memento-2024",
+    "basis": "living growing stock, 2019-2023 campaigns",
+    "shares": {
+     "Quercus": 0.289,
+     "Fagus": 0.104,
+     "Pinus": 0.106,
+     "Abies": 0.077,
+     "Picea": 0.063,
+     "Pseudotsuga": 0.048,
+     "Castanea": 0.047,
+     "Carpinus": 0.043,
+     "Fraxinus": 0.034
+    },
+    "other": 0.189
+   },
+   "street": {
+    "source": "paris-les-arbres",
+    "basis": "street-line (alignement) trees of Paris, 109,984, 2026",
+    "shares": {
+     "Platanus": 0.323,
+     "Aesculus": 0.145,
+     "Tilia": 0.113,
+     "Styphnolobium": 0.076,
+     "Acer": 0.062,
+     "Celtis": 0.031,
+     "Corylus": 0.022,
+     "Fraxinus": 0.022,
+     "Pyrus": 0.022,
+     "Prunus": 0.02,
+     "Quercus": 0.016,
+     "Ulmus": 0.013
+    },
+    "other": 0.135
+   }
+  },
+  "be": {
+   "woodland": {
+    "source": "wallonia-forest-2021",
+    "basis": "area of productive forest in Wallonia (82 % of Belgium's forest), 2018; mixes and other conifers sit in other",
+    "shares": {
+     "Picea": 0.26,
+     "Quercus": 0.17,
+     "Fagus": 0.09,
+     "Pseudotsuga": 0.05
+    },
+    "other": 0.43
+   },
+   "street": {
+    "source": "brussels-trees",
+    "basis": "managed trees on the City of Brussels territory incl. parks, 31,684, 2026",
+    "shares": {
+     "Acer": 0.147,
+     "Tilia": 0.133,
+     "Platanus": 0.12,
+     "Carpinus": 0.058,
+     "Aesculus": 0.053,
+     "Fraxinus": 0.052,
+     "Robinia": 0.029,
+     "Prunus": 0.025,
+     "Quercus": 0.025,
+     "Fagus": 0.023
+    },
+    "other": 0.335
+   }
+  },
+  "lu": {
+   "woodland": {
+    "source": "lux-ifl3-2023",
+    "basis": "area, IFN3 2023: two regional charts weighted by area",
+    "shares": {
+     "Fagus": 0.307,
+     "Quercus": 0.283,
+     "Picea": 0.162,
+     "Pseudotsuga": 0.052
+    },
+    "other": 0.196
+   },
+   "street": {
+    "source": "lux-city-trees-2024",
+    "basis": "all 21,407 trees of Luxembourg City (10,748 street trees), Jan 2023; only three genera are counted in the brochure",
+    "shares": {
+     "Acer": 0.158,
+     "Tilia": 0.104,
+     "Quercus": 0.083
+    },
+    "other": 0.655
+   }
+  },
+  "it": {
+   "woodland": {
+    "source": "infc-2015-springer",
+    "basis": "area of tall-tree forest by forest type, INFC2015; types grouped to genus, holm oak not separable",
+    "shares": {
+     "Quercus": 0.268,
+     "Fagus": 0.118,
+     "Carpinus": 0.096,
+     "Castanea": 0.087,
+     "Pinus": 0.07,
+     "Picea": 0.066,
+     "Larix": 0.044,
+     "Populus": 0.026,
+     "Abies": 0.008
+    },
+    "other": 0.217
+   },
+   "street": {
+    "source": "bologna-trees",
+    "basis": "trees in paved pits (street-like) in Bologna, 12,103, 2026",
+    "shares": {
+     "Celtis": 0.206,
+     "Fraxinus": 0.146,
+     "Platanus": 0.134,
+     "Tilia": 0.125,
+     "Prunus": 0.079,
+     "Acer": 0.053,
+     "Aesculus": 0.049,
+     "Cercis": 0.041,
+     "Ulmus": 0.041,
+     "Pyrus": 0.037
+    },
+    "other": 0.089
+   }
+  },
+  "gb": {
+   "woodland": {
+    "source": "forestresearch-fs2025",
+    "basis": "stocked area GB, conifers 2021 and broadleaves 2012 (two reference years) as shares of their sum",
+    "shares": {
+     "Picea": 0.281,
+     "Pinus": 0.128,
+     "Larix": 0.039,
+     "Pseudotsuga": 0.018,
+     "Betula": 0.091,
+     "Quercus": 0.085,
+     "Fraxinus": 0.061,
+     "Acer": 0.041,
+     "Fagus": 0.036,
+     "Salix": 0.025,
+     "Alnus": 0.022,
+     "Castanea": 0.011
+    },
+    "other": 0.162
+   },
+   "street": {
+    "source": "islington-itree-2019",
+    "basis": "council-managed street and park trees of Islington, 39,805, 2019; species shares printed for the top few only",
+    "shares": {
+     "Acer": 0.121,
+     "Platanus": 0.062,
+     "Fraxinus": 0.062,
+     "Prunus": 0.092,
+     "Sorbus": 0.042,
+     "Tilia": 0.056
+    },
+    "other": 0.565
+   }
+  },
+  "ie": {
+   "woodland": {
+    "source": "ie-nfi-2017",
+    "basis": "stocked area, NFI 2017 (fieldwork 2015-2017)",
+    "shares": {
+     "Picea": 0.547,
+     "Pinus": 0.107,
+     "Larix": 0.036,
+     "Pseudotsuga": 0.015,
+     "Salix": 0.055,
+     "Betula": 0.07,
+     "Fraxinus": 0.038,
+     "Alnus": 0.027,
+     "Quercus": 0.027,
+     "Fagus": 0.015,
+     "Acer": 0.015
+    },
+    "other": 0.048
+   },
+   "street": {
+    "source": "dublin-trees",
+    "basis": "whole Dublin City Council tree population, 15,749, 2024 (aggregated from the CSV)",
+    "shares": {
+     "Acer": 0.232,
+     "Platanus": 0.159,
+     "Tilia": 0.156,
+     "Quercus": 0.054,
+     "Carpinus": 0.048,
+     "Sorbus": 0.044,
+     "Prunus": 0.043,
+     "Betula": 0.038,
+     "Aesculus": 0.027,
+     "Fraxinus": 0.025
+    },
+    "other": 0.174
+   }
+  },
+  "es": {
+   "woodland": {
+    "source": "miteco-aef-2017",
+    "basis": "growing stock of the twelve species that make 84 % of the stock, mixed IFN3/IFN4 data",
+    "shares": {
+     "Pinus": 0.507,
+     "Eucalyptus": 0.074,
+     "Fagus": 0.073,
+     "Quercus": 0.159,
+     "Castanea": 0.027
+    },
+    "other": 0.16
+   },
+   "street": {
+    "sources": [
+     "barcelona-arbrat-viari",
+     "valencia-arbolado",
+     "madrid-arbolado-2018"
+    ],
+    "basis": "equal-weight mean of Barcelona (145,552 street trees, 2026), Valencia (79,490 street trees with a botanical name, 2026) and Madrid (230,242, 2017); Madrid's row carries only its top ten, so its other genera count as 0",
+    "shares": {
+     "Platanus": 0.198,
+     "Celtis": 0.085,
+     "Styphnolobium": 0.07,
+     "Melia": 0.049,
+     "Ligustrum": 0.046,
+     "Citrus": 0.044,
+     "Ulmus": 0.042,
+     "Acer": 0.036,
+     "Robinia": 0.029,
+     "Washingtonia": 0.029,
+     "Brachychiton": 0.029,
+     "Morus": 0.022,
+     "Tipuana": 0.019,
+     "Jacaranda": 0.018,
+     "Cercis": 0.017,
+     "Phoenix": 0.015,
+     "Pyrus": 0.014,
+     "Fraxinus": 0.011,
+     "Prunus": 0.01,
+     "Catalpa": 0.009
+    },
+    "other": 0.208
+   }
+  },
+  "pt": {
+   "woodland": {
+    "source": "icnf-ifn6-2015",
+    "basis": "forest area of mainland Portugal, IFN6 2015",
+    "shares": {
+     "Eucalyptus": 0.262,
+     "Quercus": 0.356,
+     "Pinus": 0.281,
+     "Castanea": 0.015
+    },
+    "other": 0.086
+   },
+   "street": {
+    "source": "lisboa-arvoredo",
+    "basis": "street trees (Via publica) of Lisbon, 47,733, 2026 (aggregated from the layer)",
+    "shares": {
+     "Celtis": 0.188,
+     "Platanus": 0.094,
+     "Tilia": 0.079,
+     "Jacaranda": 0.068,
+     "Acer": 0.061,
+     "Populus": 0.036,
+     "Tipuana": 0.033,
+     "Prunus": 0.031,
+     "Cercis": 0.028,
+     "Fraxinus": 0.025,
+     "Melia": 0.023,
+     "Pyrus": 0.023,
+     "Pinus": 0.02,
+     "Quercus": 0.02
+    },
+    "other": 0.271
+   }
+  },
+  "us": {
+   "woodland": {
+    "source": "fia-wo97-2017",
+    "basis": "growing stock on timberland, whole US, 2017; pines in the West are a lower bound",
+    "shares": {
+     "Pinus": 0.229,
+     "Quercus": 0.14,
+     "Pseudotsuga": 0.13,
+     "Acer": 0.07,
+     "Abies": 0.056,
+     "Tsuga": 0.047,
+     "Picea": 0.037,
+     "Liriodendron": 0.035,
+     "Populus": 0.027,
+     "Carya": 0.023,
+     "Liquidambar": 0.021,
+     "Fraxinus": 0.019,
+     "Fagus": 0.009
+    },
+    "other": 0.157
+   },
+   "street": {
+    "source": "nyc-street-trees-2015",
+    "basis": "live street trees of New York City, 652,173, 2015 (aggregated from the API)",
+    "shares": {
+     "Acer": 0.136,
+     "Platanus": 0.133,
+     "Quercus": 0.127,
+     "Gleditsia": 0.099,
+     "Pyrus": 0.09,
+     "Tilia": 0.079,
+     "Prunus": 0.064,
+     "Zelkova": 0.045,
+     "Ginkgo": 0.032,
+     "Fraxinus": 0.031,
+     "Ulmus": 0.023
+    },
+    "other": 0.141
+   }
+  },
+  "default": {
+   "woodland": {
+    "source": "soef-2020",
+    "basis": "growing stock of Europe (91 % of forest area, without Russia), 2020",
+    "shares": {
+     "Pinus": 0.296,
+     "Picea": 0.23,
+     "Fagus": 0.119,
+     "Quercus": 0.1,
+     "Betula": 0.066,
+     "Abies": 0.032
+    },
+    "other": 0.157
+   },
+   "street": {
+    "source": "streettree-arxiv-2026",
+    "basis": "street-view samples of 3.4 million trees in 133 countries; samples, not an inventory",
+    "shares": {
+     "Quercus": 0.071,
+     "Acer": 0.041,
+     "Prunus": 0.04,
+     "Pyrus": 0.037,
+     "Platanus": 0.035,
+     "Fraxinus": 0.033,
+     "Pinus": 0.031,
+     "Lagerstroemia": 0.021,
+     "Ulmus": 0.02,
+     "Gleditsia": 0.019,
+     "Liquidambar": 0.018,
+     "Ficus": 0.017,
+     "Ginkgo": 0.014,
+     "Tilia": 0.014,
+     "Populus": 0.014
+    },
+    "other": 0.575
+   }
+  }
+ },
+ "zones": {
+  "europe-temperate": {
+   "continent": "europe",
+   "climate": "temperate and humid continental",
+   "woodland": {
+    "sources": [
+     "bwi-2022",
+     "forestresearch-fs2025",
+     "ie-nfi-2017",
+     "ign-memento-2024",
+     "lfi5-waldwissen-2025",
+     "lux-ifl3-2023",
+     "nbi7-wur",
+     "oewi-waldbericht-2023",
+     "wallonia-forest-2021"
+    ],
+    "basis": "equal-weight mean of the `at`, `be`, `ch`, `de`, `fr`, `gb`, `ie`, `lu`, `nl` rows",
+    "shares": {
+     "Picea": 0.27,
+     "Quercus": 0.135,
+     "Fagus": 0.116,
+     "Pinus": 0.105,
+     "Abies": 0.031,
+     "Betula": 0.03,
+     "Larix": 0.029,
+     "Pseudotsuga": 0.028,
+     "Fraxinus": 0.02,
+     "Acer": 0.015,
+     "Alnus": 0.011,
+     "Salix": 0.011,
+     "Castanea": 0.006
+    },
+    "other": 0.193
+   },
+   "street": {
+    "sources": [
+     "berlin-street-trees-2025",
+     "brussels-trees",
+     "dublin-trees",
+     "islington-itree-2019",
+     "lux-city-trees-2024",
+     "natuur-milieu-bomen-2023",
+     "paris-les-arbres",
+     "wien-street-trees-2023",
+     "zurich-biodiv-index-2021"
+    ],
+    "basis": "equal-weight mean of the `at`, `be`, `ch`, `de`, `fr`, `gb`, `ie`, `lu`, `nl` rows",
+    "shares": {
+     "Acer": 0.161,
+     "Tilia": 0.133,
+     "Platanus": 0.099,
+     "Aesculus": 0.049,
+     "Quercus": 0.043,
+     "Fraxinus": 0.04,
+     "Prunus": 0.033,
+     "Carpinus": 0.02,
+     "Robinia": 0.017,
+     "Betula": 0.014,
+     "Ulmus": 0.01,
+     "Sorbus": 0.01,
+     "Populus": 0.009,
+     "Celtis": 0.008,
+     "Styphnolobium": 0.008,
+     "Pyrus": 0.006,
+     "Fagus": 0.006
+    },
+    "other": 0.334
+   }
+  },
+  "europe-mediterranean": {
+   "continent": "europe",
+   "climate": "dry summer and dry",
+   "woodland": {
+    "sources": [
+     "icnf-ifn6-2015",
+     "infc-2015-springer",
+     "miteco-aef-2017"
+    ],
+    "basis": "equal-weight mean of the `es`, `pt`, `it` rows",
+    "shares": {
+     "Pinus": 0.286,
+     "Quercus": 0.261,
+     "Eucalyptus": 0.112,
+     "Fagus": 0.064,
+     "Castanea": 0.043,
+     "Carpinus": 0.032,
+     "Picea": 0.022,
+     "Larix": 0.015,
+     "Populus": 0.009
+    },
+    "other": 0.156
+   },
+   "street": {
+    "sources": [
+     "barcelona-arbrat-viari",
+     "valencia-arbolado",
+     "madrid-arbolado-2018",
+     "lisboa-arvoredo",
+     "bologna-trees"
+    ],
+    "basis": "equal-weight mean of Barcelona, Valencia, Madrid, Lisbon and Bologna",
+    "shares": {
+     "Platanus": 0.164,
+     "Celtis": 0.13,
+     "Tilia": 0.046,
+     "Acer": 0.044,
+     "Styphnolobium": 0.042,
+     "Fraxinus": 0.041,
+     "Melia": 0.034,
+     "Ulmus": 0.033,
+     "Prunus": 0.028,
+     "Ligustrum": 0.028,
+     "Citrus": 0.026,
+     "Jacaranda": 0.024,
+     "Cercis": 0.024,
+     "Pyrus": 0.02,
+     "Tipuana": 0.018,
+     "Robinia": 0.018,
+     "Washingtonia": 0.017,
+     "Brachychiton": 0.017,
+     "Aesculus": 0.014,
+     "Morus": 0.013,
+     "Populus": 0.011,
+     "Pinus": 0.009
+    },
+    "other": 0.199
+   },
+   "street_coastal": {
+    "sources": [
+     "barcelona-arbrat-viari"
+    ],
+    "basis": "street trees and palms of the four sea-front neighbourhoods of Barcelona, 11,003 trees, 2026",
+    "shares": {
+     "Platanus": 0.3609,
+     "Celtis": 0.1133,
+     "Tipuana": 0.0955,
+     "Washingtonia": 0.0831,
+     "Phoenix": 0.0438,
+     "Gleditsia": 0.0321,
+     "Morus": 0.0297,
+     "Citrus": 0.0226,
+     "Brachychiton": 0.019,
+     "Grevillea": 0.0168,
+     "Ulmus": 0.0137,
+     "Styphnolobium": 0.0119,
+     "Pinus": 0.0112,
+     "Melia": 0.0094,
+     "Prunus": 0.0092,
+     "Koelreuteria": 0.0088,
+     "Quercus": 0.0087,
+     "Tilia": 0.0086,
+     "Jacaranda": 0.0085,
+     "Ligustrum": 0.0079,
+     "Tamarix": 0.0074,
+     "Schinus": 0.0061,
+     "Pyrus": 0.0059,
+     "Phytolacca": 0.0055,
+     "Albizia": 0.0055,
+     "Populus": 0.0052,
+     "Lagunaria": 0.0049,
+     "Cupressus": 0.0046,
+     "Ficus": 0.0034,
+     "Cercis": 0.0034,
+     "Magnolia": 0.0032,
+     "Acer": 0.0031
+    },
+    "other": 0.0271
+   }
+  },
+  "europe-boreal": {
+   "continent": "europe",
+   "climate": "boreal and polar",
+   "woodland": {
+    "sources": [
+     "fra2020-swe",
+     "fra2020-fin",
+     "fra2020-nor"
+    ],
+    "basis": "growing stock of Sweden, Finland and Norway pooled by volume, 2020 (7,336 million m3)",
+    "shares": {
+     "Pinus": 0.411,
+     "Picea": 0.371,
+     "Betula": 0.159,
+     "Populus": 0.016,
+     "Alnus": 0.014,
+     "Quercus": 0.007
+    },
+    "other": 0.022
+   },
+   "street": {
+    "source": "helsinki-trees-2026",
+    "basis": "26,089 street trees (paatyyppi Katu) of Helsinki's tree register, 2026",
+    "shares": {
+     "Tilia": 0.434,
+     "Betula": 0.113,
+     "Acer": 0.112,
+     "Sorbus": 0.076,
+     "Ulmus": 0.069,
+     "Quercus": 0.035,
+     "Alnus": 0.026,
+     "Populus": 0.023,
+     "Pinus": 0.021,
+     "Crataegus": 0.018,
+     "Malus": 0.017,
+     "Prunus": 0.017,
+     "Picea": 0.006,
+     "Salix": 0.006,
+     "Larix": 0.005
+    },
+    "other": 0.022
+   }
+  },
+  "north-america-temperate": {
+   "continent": "north-america",
+   "climate": "temperate and humid continental",
+   "woodland": {
+    "source": "fia-wo97-2017",
+    "basis": "the national row of `us` (growing stock on timberland, 2017)",
+    "shares": {
+     "Pinus": 0.229,
+     "Quercus": 0.14,
+     "Pseudotsuga": 0.13,
+     "Acer": 0.07,
+     "Abies": 0.056,
+     "Tsuga": 0.047,
+     "Picea": 0.037,
+     "Liriodendron": 0.035,
+     "Populus": 0.027,
+     "Carya": 0.023,
+     "Liquidambar": 0.021,
+     "Fraxinus": 0.019,
+     "Fagus": 0.009
+    },
+    "other": 0.157
+   },
+   "street": {
+    "sources": [
+     "nyc-street-trees-2015",
+     "vancouver-trees-2026"
+    ],
+    "basis": "equal-weight mean of two cities: New York (652,173 street trees, 2015) and Vancouver (184,085 public trees, 2026)",
+    "shares": {
+     "Acer": 0.182,
+     "Prunus": 0.113,
+     "Quercus": 0.088,
+     "Platanus": 0.067,
+     "Tilia": 0.058,
+     "Gleditsia": 0.05,
+     "Pyrus": 0.045,
+     "Fraxinus": 0.037,
+     "Zelkova": 0.022,
+     "Ulmus": 0.021,
+     "Carpinus": 0.018,
+     "Thuja": 0.017,
+     "Fagus": 0.017,
+     "Ginkgo": 0.016,
+     "Magnolia": 0.013,
+     "Malus": 0.012,
+     "Crataegus": 0.011,
+     "Parrotia": 0.008,
+     "Cornus": 0.008,
+     "Aesculus": 0.008,
+     "Pseudotsuga": 0.007
+    },
+    "other": 0.182
+   }
+  },
+  "north-america-boreal": {
+   "continent": "north-america",
+   "climate": "boreal and polar",
+   "woodland": {
+    "source": "fra2020-can",
+    "basis": "growing stock of Canada, 2020 (47,320 million m3); the NFI counts the first two species of each stand, 28 % is the remaining native species",
+    "shares": {
+     "Picea": 0.404,
+     "Populus": 0.114,
+     "Pinus": 0.111,
+     "Abies": 0.059,
+     "Pseudotsuga": 0.029
+    },
+    "other": 0.283
+   },
+   "street": {
+    "source": "edmonton-trees-2026",
+    "basis": "163,133 boulevard trees of Edmonton, 2026",
+    "shares": {
+     "Ulmus": 0.378,
+     "Fraxinus": 0.364,
+     "Quercus": 0.063,
+     "Tilia": 0.057,
+     "Malus": 0.041,
+     "Syringa": 0.024,
+     "Acer": 0.018,
+     "Prunus": 0.016,
+     "Aesculus": 0.008,
+     "Sorbus": 0.008,
+     "Populus": 0.007,
+     "Crataegus": 0.005
+    },
+    "other": 0.011
+   }
+  },
+  "north-america-dry": {
+   "continent": "north-america",
+   "climate": "arid, semi-arid and dry summer",
+   "woodland": {
+    "alias_of": "north-america-temperate"
+   },
+   "street": {
+    "sources": [
+     "sf-street-trees-2026",
+     "denver-trees-2026"
+    ],
+    "basis": "equal-weight mean of two cities: San Francisco (136,341 street trees, Csb, 2026) and Denver (170,240 street trees, BSk, 2026)",
+    "shares": {
+     "Acer": 0.097,
+     "Fraxinus": 0.07,
+     "Gleditsia": 0.049,
+     "Quercus": 0.047,
+     "Prunus": 0.045,
+     "Ulmus": 0.042,
+     "Tilia": 0.038,
+     "Platanus": 0.033,
+     "Pyrus": 0.032,
+     "Magnolia": 0.026,
+     "Tristaniopsis": 0.026,
+     "Pittosporum": 0.026,
+     "Metrosideros": 0.025,
+     "Ficus": 0.025,
+     "Lophostemon": 0.024,
+     "Malus": 0.021,
+     "Pinus": 0.019,
+     "Celtis": 0.017,
+     "Arbutus": 0.015,
+     "Olea": 0.013,
+     "Acacia": 0.013,
+     "Callistemon": 0.012,
+     "Gymnocladus": 0.01,
+     "Maytenus": 0.009,
+     "Ginkgo": 0.009,
+     "Catalpa": 0.009,
+     "Corymbia": 0.009,
+     "Picea": 0.008,
+     "Populus": 0.007,
+     "Juniperus": 0.006,
+     "Crataegus": 0.005
+    },
+    "other": 0.213
+   }
+  },
+  "latin-america-tropical": {
+   "continent": "latin-america",
+   "climate": "tropical",
+   "woodland": {
+    "source": "fra2020-col",
+    "basis": "volumes of Colombia's national forest inventory in FRA 2020; only the ten largest native species and the introduced ones are listed",
+    "shares": {
+     "Eperua": 0.025,
+     "Goupia": 0.024,
+     "Micrandra": 0.019,
+     "Anacardium": 0.016,
+     "Simaba": 0.016,
+     "Erisma": 0.015,
+     "Humiria": 0.013,
+     "Tachigali": 0.012,
+     "Pinus": 0.011,
+     "Mouriri": 0.01,
+     "Monopteryx": 0.01,
+     "Tectona": 0.001
+    },
+    "other": 0.828
+   },
+   "street": {
+    "alias_of": "africa-tropical"
+   }
+  },
+  "latin-america-temperate": {
+   "continent": "latin-america",
+   "climate": "temperate, dry summer and arid",
+   "woodland": {
+    "source": "fra2020-chl",
+    "basis": "growing stock of Chile, 2020 (4,494 million m3 over bark, native forest plus plantations); stands for temperate and dry southern Latin America",
+    "shares": {
+     "Nothofagus": 0.383,
+     "Eucryphia": 0.083,
+     "Laureliopsis": 0.077,
+     "Pinus": 0.07,
+     "Saxegothaea": 0.062,
+     "Weinmannia": 0.042,
+     "Aextoxicum": 0.037,
+     "Dasyphyllum": 0.031,
+     "Eucalyptus": 0.028,
+     "Araucaria": 0.027
+    },
+    "other": 0.16
+   },
+   "street": {
+    "source": "buenosaires-arbolado-2018",
+    "basis": "370,180 street trees of Buenos Aires, 2017-2018; stands for temperate and dry southern Latin America",
+    "shares": {
+     "Fraxinus": 0.414,
+     "Platanus": 0.087,
+     "Ficus": 0.067,
+     "Tilia": 0.05,
+     "Ligustrum": 0.046,
+     "Melia": 0.041,
+     "Jacaranda": 0.037,
+     "Lagerstroemia": 0.032,
+     "Tipuana": 0.025,
+     "Acer": 0.023,
+     "Liquidambar": 0.016,
+     "Syagrus": 0.009,
+     "Citrus": 0.009,
+     "Populus": 0.007,
+     "Robinia": 0.006,
+     "Styphnolobium": 0.006,
+     "Persea": 0.005
+    },
+    "other": 0.12
+   }
+  },
+  "africa-tropical": {
+   "continent": "africa",
+   "climate": "tropical",
+   "woodland": {
+    "alias_of": "asia-tropical"
+   },
+   "street": {
+    "sources": [
+     "nairobi-trees-2023",
+     "lagos-trees-2024"
+    ],
+    "basis": "equal-weight mean of two cities: Nairobi (1,966 live street trees in 12 neighbourhoods, 2023) and Lagos (1,573 records of the published ward sheets, 2024)",
+    "shares": {
+     "Polyalthia": 0.139,
+     "Roystonea": 0.106,
+     "Terminalia": 0.067,
+     "Dypsis": 0.051,
+     "Jacaranda": 0.035,
+     "Ficus": 0.031,
+     "Delonix": 0.03,
+     "Chamaecyparis": 0.028,
+     "Croton": 0.025,
+     "Filicium": 0.024,
+     "Cupressus": 0.024,
+     "Dracaena": 0.022,
+     "Persea": 0.02,
+     "Grevillea": 0.019,
+     "Eriobotrya": 0.015,
+     "Archontophoenix": 0.015,
+     "Markhamia": 0.013,
+     "Cocos": 0.013,
+     "Yucca": 0.012,
+     "Mangifera": 0.012,
+     "Spathodea": 0.011,
+     "Callistemon": 0.011,
+     "Ehretia": 0.011,
+     "Eucalyptus": 0.009,
+     "Azadirachta": 0.009
+    },
+    "other": 0.248
+   }
+  },
+  "africa-arid": {
+   "continent": "africa",
+   "climate": "arid",
+   "woodland": {
+    "alias_of": "africa-temperate"
+   },
+   "street": {
+    "alias_of": "africa-tropical"
+   }
+  },
+  "africa-temperate": {
+   "continent": "africa",
+   "climate": "temperate and dry summer",
+   "woodland": {
+    "source": "fra2020-zaf",
+    "basis": "estimated growing stock of South Africa's plantations, 2020 (898 million m3, from mean annual increment, not a measured composition); natural forest is not in it",
+    "shares": {
+     "Pinus": 0.134,
+     "Eucalyptus": 0.101,
+     "Acacia": 0.027
+    },
+    "other": 0.738
+   },
+   "street": {
+    "alias_of": "africa-tropical"
+   }
+  },
+  "asia-tropical": {
+   "continent": "asia",
+   "climate": "tropical and dry winter",
+   "woodland": {
+    "sources": [
+     "fra2020-idn",
+     "fra2020-ind"
+    ],
+    "basis": "growing stock of Indonesia and India pooled by volume, 2020 (17,869 million m3); only each country's top ten species are listed, so `other` is large",
+    "shares": {
+     "Shorea": 0.12,
+     "Syzygium": 0.039,
+     "Payena": 0.032,
+     "Terminalia": 0.031,
+     "Dipterocarpus": 0.029,
+     "Dysoxylum": 0.026,
+     "Beilschmiedia": 0.024,
+     "Vatica": 0.022,
+     "Pinus": 0.014,
+     "Tectona": 0.012,
+     "Quercus": 0.009,
+     "Anogeissus": 0.007
+    },
+    "other": 0.635
+   },
+   "street": {
+    "alias_of": "africa-tropical"
+   }
+  },
+  "asia-temperate": {
+   "continent": "asia",
+   "climate": "temperate and humid continental (East Asia)",
+   "woodland": {
+    "sources": [
+     "fra2020-chn",
+     "fra2020-jpn",
+     "fra2020-kor"
+    ],
+    "basis": "growing stock of China (2016), Japan (2017) and Korea (2015) pooled by volume (23,817 million m3)",
+    "shares": {
+     "Pinus": 0.096,
+     "Cryptomeria": 0.08,
+     "Quercus": 0.068,
+     "Abies": 0.065,
+     "Larix": 0.059,
+     "Picea": 0.043,
+     "Betula": 0.039,
+     "Cunninghamia": 0.036,
+     "Chamaecyparis": 0.032,
+     "Populus": 0.029,
+     "Eucalyptus": 0.009
+    },
+    "other": 0.444
+   },
+   "street": {
+    "source": "nilim-japan-2022",
+    "basis": "6,287,588 street trees (high trees) of Japan on 31 March 2022: the five largest genera (ranks six to ten are 3 % each and could not be named)",
+    "shares": {
+     "Ginkgo": 0.083,
+     "Prunus": 0.083,
+     "Zelkova": 0.071,
+     "Cornus": 0.056,
+     "Acer": 0.047
+    },
+    "other": 0.66
+   }
+  },
+  "asia-arid": {
+   "continent": "asia",
+   "climate": "arid and dry summer (West and Central Asia)",
+   "woodland": {
+    "source": "fra2020-tur",
+    "basis": "growing stock of Turkey, 2020 (1,697 million m3); stands for the dry-summer and dry West Asia",
+    "shares": {
+     "Pinus": 0.516,
+     "Fagus": 0.219,
+     "Quercus": 0.095,
+     "Abies": 0.074,
+     "Picea": 0.04,
+     "Cedrus": 0.017,
+     "Juniperus": 0.012,
+     "Alnus": 0.008
+    },
+    "other": 0.019
+   },
+   "street": {
+    "alias_of": "europe-mediterranean"
+   }
+  },
+  "asia-boreal": {
+   "continent": "asia",
+   "climate": "boreal and polar (Russia)",
+   "woodland": {
+    "source": "fra2020-rus",
+    "basis": "growing stock of the Russian Federation, 2020 (81,488 million m3); Larix and Pinus are four and seven species",
+    "shares": {
+     "Pinus": 0.294,
+     "Larix": 0.291,
+     "Betula": 0.173,
+     "Picea": 0.13,
+     "Populus": 0.048,
+     "Abies": 0.031,
+     "Quercus": 0.011,
+     "Tilia": 0.008
+    },
+    "other": 0.014
+   },
+   "street": {
+    "alias_of": "europe-boreal"
+   }
+  },
+  "oceania-temperate": {
+   "continent": "oceania",
+   "climate": "temperate",
+   "woodland": {
+    "source": "abares-sofr-2018",
+    "basis": "area of Australia's native forest (131.6 million ha) by forest type, 2017-18; plantations are not in it",
+    "shares": {
+     "Eucalyptus": 0.768,
+     "Acacia": 0.082,
+     "Melaleuca": 0.048
+    },
+    "other": 0.102
+   },
+   "street": {
+    "source": "melbourne-trees-2025",
+    "basis": "33,802 street trees of Melbourne's urban forest register, 2025",
+    "shares": {
+     "Platanus": 0.152,
+     "Ulmus": 0.097,
+     "Eucalyptus": 0.083,
+     "Corymbia": 0.073,
+     "Quercus": 0.045,
+     "Acer": 0.036,
+     "Angophora": 0.035,
+     "Acacia": 0.034,
+     "Melia": 0.026,
+     "Ficus": 0.022,
+     "Lophostemon": 0.021,
+     "Allocasuarina": 0.021,
+     "Zelkova": 0.019,
+     "Pyrus": 0.018,
+     "Banksia": 0.017,
+     "Melaleuca": 0.015,
+     "Brachychiton": 0.015,
+     "Celtis": 0.015,
+     "Tristaniopsis": 0.015
+    },
+    "other": 0.241
+   }
+  },
+  "oceania-tropical": {
+   "continent": "oceania",
+   "climate": "tropical",
+   "woodland": {
+    "alias_of": "oceania-temperate"
+   },
+   "street": {
+    "alias_of": "africa-tropical"
+   }
+  },
+  "oceania-arid": {
+   "continent": "oceania",
+   "climate": "arid",
+   "woodland": {
+    "alias_of": "oceania-temperate"
+   },
+   "street": {
+    "alias_of": "oceania-temperate"
+   }
+  },
+  "north-america-subtropical": {
+   "continent": "north-america",
+   "climate": "subtropical and tropical (Cfa, A) of Florida, the Gulf coast and south Texas, south of about 31 degrees N",
+   "woodland": {
+    "sources": [
+     "fia-fl-2023"
+    ],
+    "basis": "aboveground biomass of live trees on forest land, Florida, FIA 2023 evaluation",
+    "shares": {
+     "Pinus": 0.356,
+     "Taxodium": 0.107,
+     "Nyssa": 0.072,
+     "Sabal": 0.052,
+     "Magnolia": 0.03,
+     "Liquidambar": 0.028,
+     "Acer": 0.028,
+     "Fraxinus": 0.018,
+     "Gordonia": 0.015,
+     "Carya": 0.01,
+     "Ulmus": 0.004,
+     "Liriodendron": 0.004,
+     "Prunus": 0.003,
+     "Quercus virginiana": 0.248
+    },
+    "other": 0.025,
+    "note": "Quercus is counted as live oak (Quercus virginiana), the dominant oak of the region."
+   },
+   "street": {
+    "sources": [
+     "miami-beach-trees",
+     "nola-tree-location",
+     "austin-tree-inventory"
+    ],
+    "basis": "equal-weight mean of three tree registers: Miami Beach (56,000 trees), New Orleans (105,000) and Austin (59,000)",
+    "shares": {
+     "Lagerstroemia": 0.123,
+     "Ulmus": 0.064,
+     "Cocos": 0.051,
+     "Sabal": 0.036,
+     "Roystonea": 0.028,
+     "Carya": 0.025,
+     "Coccoloba": 0.025,
+     "Taxodium": 0.025,
+     "Ilex": 0.024,
+     "Magnolia": 0.023,
+     "Juniperus": 0.02,
+     "Phoenix": 0.019,
+     "Celtis": 0.019,
+     "Veitchia": 0.017,
+     "Quercus virginiana": 0.212
+    },
+    "other": 0.289,
+    "note": "Quercus is counted as live oak (Quercus virginiana), the dominant oak of the region."
+   },
+   "street_coastal": {
+    "sources": [
+     "miami-beach-trees"
+    ],
+    "basis": "the Miami Beach tree register, 56,059 trees",
+    "shares": {
+     "Cocos": 0.152,
+     "Sabal": 0.0889,
+     "Roystonea": 0.083,
+     "Coccoloba": 0.0741,
+     "Veitchia": 0.0513,
+     "Phoenix": 0.0458,
+     "Conocarpus": 0.0454,
+     "Swietenia": 0.0356,
+     "Ptychosperma": 0.0343,
+     "Washingtonia": 0.0253,
+     "Thrinax": 0.019,
+     "Bursera": 0.0175,
+     "Casuarina": 0.0168,
+     "Tabebuia": 0.0163,
+     "Lagerstroemia": 0.0145,
+     "Livistona": 0.014,
+     "Ficus": 0.0131,
+     "Dypsis": 0.0128,
+     "Lysiloma": 0.0117,
+     "Ligustrum": 0.0113,
+     "Calophyllum": 0.0105,
+     "Bucida": 0.0102,
+     "Delonix": 0.0078,
+     "Bulnesia": 0.0077,
+     "Eugenia": 0.0066,
+     "Hyophorbe": 0.0065,
+     "Clusia": 0.0064,
+     "Caesalpinia": 0.0062,
+     "Cordia": 0.006,
+     "Ilex": 0.0042,
+     "Wodyetia": 0.0038,
+     "Syagrus": 0.0035,
+     "Myrcianthes": 0.0032,
+     "Latania": 0.0031,
+     "Bismarckia": 0.0031,
+     "Quercus virginiana": 0.0505
+    },
+    "other": 0.078,
+    "note": "Holds only for tropical climate classes (`koppen` A).",
+    "koppen": [
+     "A"
+    ]
+   }
+  },
+  "europe-canarian": {
+   "continent": "europe",
+   "climate": "the Canary Islands (subtropical, mostly arid at the coast, Canary pine and laurel forest above)",
+   "woodland": {
+    "sources": [
+     "miteco-ifn3-canarias"
+    ],
+    "basis": "forest area by main species, IFN3 (1997-2007), both Canary provinces, 134,091 ha",
+    "shares": {
+     "Pinus": 0.688,
+     "Morella": 0.077,
+     "Erica": 0.068,
+     "Laurus": 0.041,
+     "Eucalyptus": 0.03,
+     "Ilex": 0.031,
+     "Castanea": 0.017,
+     "Persea": 0.013,
+     "Phoenix": 0.0004
+    },
+    "other": 0.035
+   },
+   "street": {
+    "alias_of": "europe-mediterranean"
+   }
+  }
+ },
+ "country_zone": {
+  "at": "europe-temperate",
+  "be": "europe-temperate",
+  "ch": "europe-temperate",
+  "de": "europe-temperate",
+  "fr": "europe-temperate",
+  "gb": "europe-temperate",
+  "ie": "europe-temperate",
+  "lu": "europe-temperate",
+  "nl": "europe-temperate",
+  "es": "europe-mediterranean",
+  "it": "europe-mediterranean",
+  "pt": "europe-mediterranean",
+  "us": "north-america-temperate"
+ },
+ "country_koppen": {
+  "de": [
+   "C",
+   "D",
+   "E"
+  ],
+  "at": [
+   "C",
+   "D",
+   "E"
+  ],
+  "ch": [
+   "C",
+   "D",
+   "E"
+  ],
+  "nl": [
+   "C",
+   "D",
+   "E"
+  ],
+  "fr": [
+   "C",
+   "D",
+   "E"
+  ],
+  "be": [
+   "C",
+   "D",
+   "E"
+  ],
+  "lu": [
+   "C",
+   "D",
+   "E"
+  ],
+  "it": [
+   "C",
+   "D"
+  ],
+  "gb": [
+   "C",
+   "D",
+   "E"
+  ],
+  "ie": [
+   "C",
+   "D",
+   "E"
+  ],
+  "es": [
+   "C",
+   "D",
+   "B"
+  ],
+  "pt": [
+   "C",
+   "B"
+  ],
+  "us": [
+   "C",
+   "D"
+  ]
+ },
+ "continent_of_country": {
+  "europe": [
+   "AD",
+   "AL",
+   "AT",
+   "AX",
+   "BA",
+   "BE",
+   "BG",
+   "BY",
+   "CH",
+   "CY",
+   "CZ",
+   "DE",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FO",
+   "FR",
+   "GB",
+   "GG",
+   "GI",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IM",
+   "IS",
+   "IT",
+   "JE",
+   "LI",
+   "LT",
+   "LU",
+   "LV",
+   "MC",
+   "MD",
+   "ME",
+   "MK",
+   "MT",
+   "NL",
+   "NO",
+   "PL",
+   "PT",
+   "RO",
+   "RS",
+   "SE",
+   "SI",
+   "SJ",
+   "SK",
+   "SM",
+   "UA",
+   "VA",
+   "XK"
+  ],
+  "north-america": [
+   "US",
+   "CA",
+   "GL",
+   "BM",
+   "PM"
+  ],
+  "latin-america": [
+   "MX",
+   "GT",
+   "BZ",
+   "SV",
+   "HN",
+   "NI",
+   "CR",
+   "PA",
+   "CU",
+   "JM",
+   "HT",
+   "DO",
+   "PR",
+   "BS",
+   "BB",
+   "TT",
+   "AG",
+   "DM",
+   "GD",
+   "KN",
+   "LC",
+   "VC",
+   "AW",
+   "CW",
+   "SX",
+   "BQ",
+   "BL",
+   "MF",
+   "GP",
+   "MQ",
+   "KY",
+   "TC",
+   "VG",
+   "VI",
+   "AI",
+   "MS",
+   "CO",
+   "VE",
+   "GY",
+   "SR",
+   "GF",
+   "EC",
+   "PE",
+   "BR",
+   "BO",
+   "PY",
+   "UY",
+   "AR",
+   "CL",
+   "FK",
+   "GS"
+  ],
+  "africa": [
+   "DZ",
+   "AO",
+   "BJ",
+   "BW",
+   "BF",
+   "BI",
+   "CM",
+   "CV",
+   "CF",
+   "TD",
+   "KM",
+   "CG",
+   "CD",
+   "CI",
+   "DJ",
+   "EG",
+   "GQ",
+   "ER",
+   "SZ",
+   "ET",
+   "GA",
+   "GM",
+   "GH",
+   "GN",
+   "GW",
+   "KE",
+   "LS",
+   "LR",
+   "LY",
+   "MG",
+   "MW",
+   "ML",
+   "MR",
+   "MU",
+   "YT",
+   "MA",
+   "MZ",
+   "NA",
+   "NE",
+   "NG",
+   "RE",
+   "RW",
+   "SH",
+   "ST",
+   "SN",
+   "SC",
+   "SL",
+   "SO",
+   "ZA",
+   "SS",
+   "SD",
+   "TZ",
+   "TG",
+   "TN",
+   "UG",
+   "EH",
+   "ZM",
+   "ZW",
+   "TF"
+  ],
+  "asia": [
+   "AF",
+   "AM",
+   "AZ",
+   "BH",
+   "BD",
+   "BT",
+   "BN",
+   "KH",
+   "CN",
+   "CX",
+   "CC",
+   "GE",
+   "HK",
+   "IN",
+   "ID",
+   "IR",
+   "IQ",
+   "IL",
+   "JP",
+   "JO",
+   "KZ",
+   "KW",
+   "KG",
+   "LA",
+   "LB",
+   "MO",
+   "MY",
+   "MV",
+   "MN",
+   "MM",
+   "NP",
+   "KP",
+   "OM",
+   "PK",
+   "PS",
+   "PH",
+   "QA",
+   "RU",
+   "SA",
+   "SG",
+   "KR",
+   "LK",
+   "SY",
+   "TW",
+   "TJ",
+   "TH",
+   "TL",
+   "TR",
+   "TM",
+   "AE",
+   "UZ",
+   "VN",
+   "YE",
+   "IO"
+  ],
+  "oceania": [
+   "AU",
+   "NZ",
+   "FJ",
+   "PG",
+   "SB",
+   "VU",
+   "NC",
+   "PF",
+   "WS",
+   "TO",
+   "KI",
+   "FM",
+   "MH",
+   "PW",
+   "NR",
+   "TV",
+   "CK",
+   "NU",
+   "TK",
+   "WF",
+   "AS",
+   "GU",
+   "MP",
+   "PN",
+   "NF",
+   "HM"
+  ]
+ },
+ "koppen_classes": [
+  "Af",
+  "Am",
+  "Aw",
+  "BWh",
+  "BWk",
+  "BSh",
+  "BSk",
+  "Csa",
+  "Csb",
+  "Csc",
+  "Cwa",
+  "Cwb",
+  "Cwc",
+  "Cfa",
+  "Cfb",
+  "Cfc",
+  "Dsa",
+  "Dsb",
+  "Dsc",
+  "Dsd",
+  "Dwa",
+  "Dwb",
+  "Dwc",
+  "Dwd",
+  "Dfa",
+  "Dfb",
+  "Dfc",
+  "Dfd",
+  "ET",
+  "EF"
+ ],
+ "koppen_zone": {
+  "europe": {
+   "A": "europe-mediterranean",
+   "B": "europe-mediterranean",
+   "Cs": "europe-mediterranean",
+   "C": "europe-temperate",
+   "D": "europe-temperate",
+   "Dsc": "europe-boreal",
+   "Dsd": "europe-boreal",
+   "Dwc": "europe-boreal",
+   "Dwd": "europe-boreal",
+   "Dfc": "europe-boreal",
+   "Dfd": "europe-boreal",
+   "E": "europe-boreal"
+  },
+  "north-america": {
+   "A": "latin-america-tropical",
+   "B": "north-america-dry",
+   "Cs": "north-america-dry",
+   "C": "north-america-temperate",
+   "D": "north-america-temperate",
+   "Dsc": "north-america-boreal",
+   "Dsd": "north-america-boreal",
+   "Dwc": "north-america-boreal",
+   "Dwd": "north-america-boreal",
+   "Dfc": "north-america-boreal",
+   "Dfd": "north-america-boreal",
+   "E": "north-america-boreal"
+  },
+  "latin-america": {
+   "A": "latin-america-tropical",
+   "B": "latin-america-temperate",
+   "Cw": "latin-america-tropical",
+   "C": "latin-america-temperate",
+   "D": "latin-america-temperate",
+   "E": "latin-america-temperate"
+  },
+  "africa": {
+   "A": "africa-tropical",
+   "B": "africa-arid",
+   "C": "africa-temperate",
+   "D": "africa-temperate",
+   "E": "africa-temperate"
+  },
+  "asia": {
+   "A": "asia-tropical",
+   "B": "asia-arid",
+   "Cs": "asia-arid",
+   "Cw": "asia-tropical",
+   "C": "asia-temperate",
+   "D": "asia-temperate",
+   "Dsc": "asia-boreal",
+   "Dsd": "asia-boreal",
+   "Dwc": "asia-boreal",
+   "Dwd": "asia-boreal",
+   "Dfc": "asia-boreal",
+   "Dfd": "asia-boreal",
+   "E": "asia-boreal"
+  },
+  "oceania": {
+   "A": "oceania-tropical",
+   "B": "oceania-arid",
+   "C": "oceania-temperate",
+   "D": "oceania-temperate",
+   "E": "oceania-temperate"
+  }
+ },
+ "zone_override": {
+  "ru": {
+   "D": "asia-boreal",
+   "E": "asia-boreal"
+  }
+ },
+ "climate_map": {
+  "product": "Koppen-Geiger climate classification maps, 1991-2020 (Beck et al. 2023, Scientific Data 10, 724)",
+  "licence": "CC BY 4.0 (figshare record 21789074)",
+  "url": "https://doi.org/10.6084/m9.figshare.21789074"
+ },
+ "zone_regions": [
+  {
+   "zone": "europe-canarian",
+   "bbox": [
+    -18.6,
+    27.4,
+    -13.2,
+    29.6
+   ],
+   "note": "The Canary Islands. Their 0.5 degree cells do not differ from the mainland's."
+  },
+  {
+   "zone": "north-america-subtropical",
+   "countries": [
+    "us"
+   ],
+   "bbox": [
+    -100.0,
+    24.0,
+    -78.5,
+    31.0
+   ],
+   "koppen": [
+    "A",
+    "Cfa"
+   ],
+   "note": "Florida, the Gulf coast and south Texas."
+  },
+  {
+   "zone": "latin-america-tropical",
+   "countries": [
+    "fr",
+    "nl",
+    "gb",
+    "us"
+   ],
+   "bbox": [
+    -90.0,
+    1.0,
+    -50.0,
+    27.0
+   ],
+   "note": "Caribbean territories and French Guiana, whose country lies on another continent. Florida's box must come first."
+  },
+  {
+   "zone": "africa-tropical",
+   "countries": [
+    "fr",
+    "gb"
+   ],
+   "bbox": [
+    40.0,
+    -26.0,
+    80.0,
+    -5.0
+   ],
+   "note": "Reunion, Mayotte and Chagos."
+  },
+  {
+   "zone": "oceania-tropical",
+   "countries": [
+    "fr",
+    "us",
+    "gb"
+   ],
+   "bbox": [
+    -180.0,
+    -30.0,
+    -125.0,
+    25.0
+   ],
+   "note": "French Polynesia, Wallis and Futuna, Hawaii, American Samoa and Pitcairn."
+  },
+  {
+   "zone": "oceania-tropical",
+   "countries": [
+    "fr",
+    "us"
+   ],
+   "bbox": [
+    150.0,
+    -25.0,
+    180.0,
+    22.0
+   ],
+   "note": "New Caledonia and Guam."
+  }
+ ],
+ "species_wikidata": {
+  "Q165145": "Quercus robur",
+  "Q158608": "Quercus petraea",
+  "Q218155": "Quercus ilex",
+  "Q147525": "Quercus rubra",
+  "Q146149": "Fagus sylvatica",
+  "Q158746": "Tilia cordata",
+  "Q156831": "Tilia platyphyllos",
+  "Q26745": "Acer platanoides",
+  "Q156944": "Acer pseudoplatanus",
+  "Q158785": "Acer campestre"
+ }
+}

@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "neighborhood_track_builder"
+version = "0.3.147"
+name = "Neighborhood Track Builder"
+tagline = "Import an NTB project, export it as an Assetto Corsa track"
+maintainer = "drose030"
+type = "add-on"
+
+# The oldest version the add-on was tested on.
+blender_version_min = "5.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 drose030"]
+
+tags = ["Import-Export", "Game Engine"]
+
+[permissions]
+files = "Read NTB project folders, write the exported project and KN5"
